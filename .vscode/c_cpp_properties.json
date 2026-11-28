@@ -16,7 +16,7 @@
                 "${workspaceFolder}/**"
             ],
             "compilerPath": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
-            "cppStandard": "gnu++20",
+            "cppStandard": "gnu++23",
             "intelliSenseMode": "windows-gcc-x64"
         }
     ],
